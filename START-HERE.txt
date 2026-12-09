@@ -1,7 +1,18 @@
 JARVIS — START HERE
 
-MAC: Double-click START-JARVIS.command. If macOS blocks it, right-click > Open. Keep Terminal open.
-WINDOWS: Double-click START-JARVIS.bat. Python 3 is required.
+IPAD INSTALL (recommended)
+1. Extract this ZIP on a computer.
+2. Upload the complete JARVIS-REBUILT folder to a free HTTPS static host such as Netlify Drop.
+3. Open the site's HTTPS URL in Safari on your iPad.
+4. Allow microphone access when asked.
+5. Tap Share > Add to Home Screen to install JARVIS like an app.
+6. Open Settings > iPad Automation and configure your Apple Shortcuts.
 
-Then open Settings in JARVIS to import your ChatGPT export ZIP.
-See README.md for details and AI endpoint setup.
+MAC LOCAL PREVIEW
+Double-click START-JARVIS.command. If macOS blocks it, right-click > Open. Keep Terminal open.
+
+WINDOWS LOCAL PREVIEW
+Double-click START-JARVIS.bat. Python 3 is required.
+
+VOICE COMMANDS WORK LOCALLY. Open-ended AI conversation needs a secure AI endpoint; no API key or paid AI service is bundled.
+See README.md for the command list, Apple Shortcuts setup, privacy notes and AI endpoint configuration.

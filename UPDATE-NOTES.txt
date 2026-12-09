@@ -1,0 +1,20 @@
+JARVIS visual update
+
+- Home screen now uses a pure-black immersive background with a large animated blue neural brain network.
+- The JARVIS assistant is a small glowing orb on the right, overlapping the brain area.
+- Tapping the orb opens a floating chat panel; tapping the close control collapses it.
+- The hamburger button opens the navigation drawer.
+- Floating assistant supports typed messages, browser speech input where supported, and spoken replies through browser speech synthesis.
+- Voice support depends on browser permissions and Web Speech API availability. A live AI endpoint is still required for generated AI answers; the UI does not include an AI service or API credits.
+- Existing local notes, projects, tasks, and ChatGPT ZIP importer remain in the app.
+
+For iPad: upload the ZIP to your hosting service to replace the previous static site. Keep private ChatGPT exports, passwords, and API keys out of public website files.
+
+JARVIS iPad action upgrade
+
+- Added local voice command handling for notes, saved memories, tasks, reminders, local knowledge search, web search, app launching, message drafts, backups, and Apple Shortcut handoff.
+- Assistant conversation turns persist in the local workspace and are restored in the floating assistant.
+- Added configurable Apple Shortcut names in Settings for reminder and general automation handoff.
+- Added sequential command handling with “and then”.
+- Added iPad install instructions and documented iPadOS permission limits.
+- No hosted LLM or API key is bundled; open-ended AI conversation still requires a secure server endpoint.
