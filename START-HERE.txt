@@ -1,0 +1,7 @@
+JARVIS — START HERE
+
+MAC: Double-click START-JARVIS.command. If macOS blocks it, right-click > Open. Keep Terminal open.
+WINDOWS: Double-click START-JARVIS.bat. Python 3 is required.
+
+Then open Settings in JARVIS to import your ChatGPT export ZIP.
+See README.md for details and AI endpoint setup.
